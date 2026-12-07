@@ -16,67 +16,64 @@
 
 **💡 Now**
 
-- 🧑‍💻 **Work** · 在 AI 初创公司从事企业 AI 平台与 Agent 应用的研发与交付。
+- 🧑‍💻 **Work** · 在重庆昭析科技研发企业 AI 平台，主要做多模态知识库、Agent 编排和垂直场景交付。
 - 🧭 **Learning** · 最近在学习 **AI Infra** 相关技术栈。
 
-**🛠 Tech**
+**语言、后端与前端**
 
-- ☕ **Backend** · Java、Go、Python。
-- 🎨 **Frontend** · Vue、React、TypeScript。
-- 🤖 **AI** · RAG、Spring AI、LangChain、LangGraph、Ollama、LoRA。
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Java-Dark.svg" alt="Java" width="48" height="48">
-  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/GoLang.svg" alt="Go" width="48" height="48">
-  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Python-Dark.svg" alt="Python" width="48" height="48">
-  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Spring-Dark.svg" alt="Spring" width="48" height="48">
-  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/VueJS-Dark.svg" alt="Vue" width="48" height="48">
-  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/React-Dark.svg" alt="React" width="48" height="48">
-  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/TypeScript.svg" alt="TypeScript" width="48" height="48">
-  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Git.svg" alt="Git" width="48" height="48">
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Java-Dark.svg" alt="Java" title="Java" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/GoLang.svg" alt="Go" title="Go" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Python-Dark.svg" alt="Python" title="Python" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Spring-Dark.svg" alt="Spring Boot" title="Spring Boot" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/FastAPI.svg" alt="FastAPI" title="FastAPI" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/VueJS-Dark.svg" alt="Vue" title="Vue" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/React-Dark.svg" alt="React" title="React" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/TypeScript.svg" alt="TypeScript" title="TypeScript" width="40" height="40">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/-RAG-7C3AED?style=flat-square" alt="RAG" height="24">
-  <img src="https://img.shields.io/badge/-Spring_AI-6DB33F?style=flat-square&amp;logo=spring&amp;logoColor=white" alt="Spring AI" height="24">
-  <img src="https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&amp;logo=langchain&amp;logoColor=white" alt="LangChain" height="24">
-  <img src="https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&amp;logo=langgraph&amp;logoColor=white" alt="LangGraph" height="24">
-  <img src="https://img.shields.io/badge/-Ollama-24292F?style=flat-square&amp;logo=ollama&amp;logoColor=white" alt="Ollama" height="24">
-  <img src="https://img.shields.io/badge/-LoRA-EA580C?style=flat-square" alt="LoRA" height="24">
+**数据与工程交付**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/MySQL-Dark.svg" alt="MySQL" title="MySQL" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Redis-Dark.svg" alt="Redis" title="Redis" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Docker.svg" alt="Docker" title="Docker" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Nginx.svg" alt="Nginx" title="Nginx" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Jenkins-Dark.svg" alt="Jenkins" title="Jenkins" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Linux-Dark.svg" alt="Linux" title="Linux" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Git.svg" alt="Git" title="Git" width="40" height="40">
+</p>
+
+**Agent、模型与评测**
+
+<p>
+  <img src="https://img.shields.io/badge/-RAG-7C3AED?style=flat-square" alt="RAG" height="23">
+  <img src="https://img.shields.io/badge/-MCP-4353AA?style=flat-square" alt="MCP" height="23">
+  <img src="https://img.shields.io/badge/-Spring%20AI-6DB33F?style=flat-square&amp;logo=spring&amp;logoColor=white" alt="Spring AI" height="23">
+  <img src="https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&amp;logo=langchain&amp;logoColor=white" alt="LangChain" height="23">
+  <img src="https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&amp;logo=langgraph&amp;logoColor=white" alt="LangGraph" height="23">
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/-Langfuse-2962FF?style=flat-square" alt="Langfuse" height="23">
+  <img src="https://img.shields.io/badge/-Ragas-156B64?style=flat-square" alt="Ragas" height="23">
+  <img src="https://img.shields.io/badge/-Ollama-24292F?style=flat-square&amp;logo=ollama&amp;logoColor=white" alt="Ollama" height="23">
+  <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" height="23">
+  <img src="https://img.shields.io/badge/-LoRA-B45309?style=flat-square" alt="LoRA" height="23">
 </p>
 
 </details>
 
 ---
 
-### 🚀 Projects
-
-**🧪 Public Projects**
-
-<img src="assets/projects/ai-engineering-handbook.png" alt="AI Engineering Handbook icon" width="22" height="22"> [**ai-engineering-handbook**](https://github.com/lizhe-0423/ai-engineering-handbook) · Practical notes on AI education, enterprise AI platforms, Agent engineering and AI Infra.
-
-  
-<img src="assets/projects/tiktok.png" alt="Distributed video service icon" width="22" height="22"> [**tiktok**](https://github.com/lizhe-0423/tiktok) · A distributed video service built with Go, Kitex, Hertz and GORM during the 5th ByteDance Youth Training Camp.
-
-  
----
-
 ### 🌱 Timeline
 
-- **2022** · 📚 大二开始学习编程，加入学校计算机社团。
-- **2022.10** · 🏅 获第 20 届省级软件设计大赛 **二等奖**。
-- **2022.11** · 🥉 获移动互联网创新创业大赛 **三等奖**。
-- **2023.01** · 🌐 参与 [CloudWeGo / Hertz #561](https://github.com/cloudwego/hertz/issues/561#issuecomment-1406240523) 的问题反馈与排查，补充 Windows 环境下的依赖编译报错信息。
-- **2023.07** · 🛰️ 在航天神软体系子公司担任大数据实习生，参与 GIS 系统开发。
-- **2023.07** · ✍️ 获稀土掘金「新人启航计划」**优质证书**。
-- **2023.09** · ☕ 在亚信科技担任 Java 开发实习生，参与中移 iHR 系统，并提前获得转正 offer。
-- **2023.09** · 🏆 获第 16 届中国大学生计算机设计大赛 **全国二等奖 / 省一等奖**。
-- **2023.12** · 🧑‍💻 参加第 5 届字节跳动青训营进阶班，完成 [tiktok](https://github.com/lizhe-0423/tiktok) 分布式视频服务项目；开始参与编程导航社区。
-- **2024.04** · 🌱 获苏州寻息科技春招 offer，毕业后从事物联网人员定位系统开发。
-- **2025.07** · 🏅 参加 Trae「超级体验官」，获得掘金颁发的 **「深度体验奖」**。
-- **2025.11** · 🤖 入职济南启焰烽科，从事后端研发与 AI 教育产品开发。
-- **2025.12** · 🎉 全网累计粉丝突破 **400+**。
-- **2026.09** · 🚀 入职当前公司，从事企业 AI 应用与 Agent 开发。
+- **2021** · 开始学习编程，加入学校计算机协会。
+- **2022** · 成为软件实验室主力成员，获山东省软件设计大赛奖项。
+- **2023** · 在亚信科技担任 Java 开发实习生，参与中移 iHR 系统开发。
+- **2024** · 在苏州寻息电子科技有限公司从事企业安全信息化及安全生产数据上报开发。
+- **2025** · 负责[师大网校](https://www.sdshengben.net/app)专升本平台 AI 升级，推动 AI 答疑与智能批改面向数万学员上线。
+- **2026** · 加入重庆昭析科技，研发企业 AI 平台与 Agent 应用，推动多模态知识库和 Agent 编排在海外智能客服场景落地。
 
 ---
 
