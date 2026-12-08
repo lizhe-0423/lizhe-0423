@@ -11,8 +11,7 @@
   <a href="mailto:lizhi.wzy@gmail.com"><img src="https://img.shields.io/badge/Gmail-lizhi.wzy%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<details open>
-<summary><b>👋 About Me</b></summary>
+### 👋 About Me
 
 <br>
 
@@ -52,27 +51,6 @@
 ---
 
 ### 🌟 Stats
-
-<p align="center">
-  <a href="https://github.com/lizhe-0423">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=lizhe-0423&theme=dark&background=0D1117&border=30363D&stroke=30363D&ring=9B8AFB&fire=FFB347&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=B7A8F5&sideLabels=B1BAC4&dates=8B949E&border_radius=10&disable_animations=true&timezone=Asia%2FShanghai">
-      <img src="https://streak-stats.demolab.com/?user=lizhe-0423&theme=default&background=FFFFFF&border=E4E2E2&stroke=E4E2E2&ring=8B7AE8&fire=FFB347&currStreakNum=333333&sideNums=333333&currStreakLabel=6C5BC9&sideLabels=59636E&dates=777777&border_radius=10&disable_animations=true&timezone=Asia%2FShanghai" alt="GitHub contribution streak" width="480">
-    </picture>
-  </a>
-</p>
-
-<details>
-<summary>🗓️ Contribution Calendar</summary>
-
-<p align="center">
-  <a href="https://github.com/lizhe-0423">
-    <img src="https://ghchart.rshah.org/7c6ce7/lizhe-0423" alt="GitHub contribution calendar" width="100%">
-  </a>
-</p>
-
-</details>
-
----
+[![lizhe-0423's GitHubCard](https://githubcard.com/lizhe-0423.svg?d=_VO-_-KD52FT)](https://githubcard.com/lizhe-0423/card?utm_source=github&utm_medium=readme)
 
 <p align="center"><em>Talk is cheap. Show me the code.</em></p>
